@@ -62,3 +62,8 @@ results/
 # Keep sample files for reference
 !heat-signature-zero-submission-sample.npz
 !heat-signature-zero-test-data.pkl
+
+# Ignore large training datasets
+dataset_large.pkl
+large_dataset.pkl
+*_large.pkl
